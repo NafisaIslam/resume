@@ -1,0 +1,30 @@
+# This workspace also contains unrelated side projects and personal notes.
+# Only the resume generator, assets, and output files belong in this public repo.
+
+# Unrelated project subdirectories (each has its own repo)
+project1-fastapi/
+project2-django/
+
+# Editor metadata
+.vscode/
+.idea/
+
+# Workspace-level personal notes (not for public repo)
+HOW_TO_TEST.md
+PLAN.md
+notes.md
+*.local.md
+
+# Previous resume versions (kept locally for reference only)
+Resume_NafisaIslam2026.docx
+Resume_NafisaIslam2026.pdf
+Resume_NafisaIslam2026_main.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
